@@ -1,0 +1,23 @@
+{
+  "name": "jsmastery-devops",
+  "version": "1.0.0",
+  "description": "Learning some devops",
+  "homepage": "https://github.com/TobCraft3521/jsmastery-devops#readme",
+  "bugs": {
+    "url": "https://github.com/TobCraft3521/jsmastery-devops/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TobCraft3521/jsmastery-devops.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "start": "tsx sample.ts",
+    "test": "tsx test.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}
